@@ -45,6 +45,6 @@ CALDER(
   genome = genomeID,
   save_dir = file.path(output),
   save_intermediate_data = F,
-  n_cores = 32,
+  n_cores = 8,
   sub_domains = F
 )
